@@ -38,14 +38,8 @@ The dataset includes:
 - Analyzed monthly sales trends.
 - Built an interactive dashboard for decision-making.
 
-## 📷 Dashboard Preview
-
-## 📷 Dashboard Preview
-
-![Dashboard](Dashboard.jpeg)
-
 ## 📁 Files
 - Walmart_Dashboard.pbix
 - Walmart_SQL_Queries.sql
 - Walmart.csv
-- dashboard.png
+- walmart_dashboard.png
